@@ -1,0 +1,7 @@
+target/
+.horizon/
+mod.wasm
+build.log
+server-plugin/out/
+*.hmod
+*.jar

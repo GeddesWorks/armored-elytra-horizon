@@ -1,0 +1,6 @@
+name: ArmoredElytraSync
+version: 0.1.2
+main: dev.geddes.armoredelytrasync.ArmoredElytraSync
+api-version: '1.21'
+description: Tells the armored_elytra client mod which chestplates other players' armored elytras hide.
+website: https://github.com/GeddesWorks/armored-elytra-horizon

@@ -1,0 +1,9 @@
+id = "armored_elytra"
+name = "Armored Elytra"
+version = "0.3.0"
+description = "Shows the chestplate merged into an armored elytra together with the wings."
+authors = ["GeddesWorks"]
+license = "GPL-3.0-only"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]

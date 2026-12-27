@@ -1,6 +1,6 @@
 id = "armored_elytra"
 name = "Armored Elytra"
-version = "0.3.0"
+version = "0.3.1"
 description = "Shows the chestplate merged into an armored elytra together with the wings."
 authors = ["GeddesWorks"]
 license = "GPL-3.0-only"
